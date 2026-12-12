@@ -1,0 +1,16 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "South Park",
+  "wikidata": "Q2636173",
+  "system": "N64",
+  "type": "recomp",
+  "project": "South Park: Recompiled (Brazil)",
+  "status": "released",
+  "targets": ["Windows"],
+  "toolchain": ["N64Recomp", "N64ModernRuntime", "RT64"],
+  "original": {"region": "Brazil", "serial": "NDTB", "sha1": "26623418f8c6f271ba36b68eaecb18db19563b2b"},
+  "launchers": [{"path": "recomplauncher.json", "in": "release"}],
+  "maintainers": [{"name": "ADHD-TISM", "link": "https://github.com/ADHD-TISM"}],
+  "links": [{"label": "Source code", "url": "https://github.com/ADHD-TISM/South-Park-Recomp"}],
+  "notes": "Early work in progress. Releases of the Brazilian Portuguese version; the source is in ADHD-TISM/South-Park-Recomp."
+}
